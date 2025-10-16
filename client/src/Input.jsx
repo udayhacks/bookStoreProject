@@ -6,7 +6,7 @@ export default function Input() {
   const [title, setTitle] = useState("");
   const [releaseYear, setReleaseYear] = useState();
   const [error, setError] = useState(null);
-  cons [updateBookname, setUpdateBookname] = useState("");
+  const [updateBookname, setUpdateBookname] = useState("");
 
 
 
@@ -14,6 +14,8 @@ export default function Input() {
     fetchBooks();
   }, []);
 
+
+  // get method ;
   const fetchBooks = async () => {
     try {
       const response = await fetch("http://127.0.0.1:8000/api/books/");
@@ -53,7 +55,7 @@ export default function Input() {
 
 
 
-  const updateBook = async (id) => {
+  const UpdateBook = async (id) => {
 
   try{
   const bookData = {
@@ -69,18 +71,14 @@ export default function Input() {
 
   if (!response.ok) {
     throw new Error("Failed to update book"); 
-  } else {
+    } else {
     const data = await response.json();
     setBooks((prev) =>
       prev.map(book => book.id === id ? data : book)
     );
     
   }
-
-    
-  
-  
-  }catch(err){  
+    }catch(err){  
     console.error("Error updating book:", err);
     setError("Could not update book.");
   }

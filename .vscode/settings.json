@@ -11,7 +11,7 @@
     "terminal.integrated.minimumContrastRatio": 1,
 
     // ================= Color Theme =================
-    "workbench.colorTheme": "One Dark Pro",  // choose your favorite theme
+    "workbench.colorTheme": "Visual Studio Dark",  // choose your favorite theme
     "workbench.colorCustomizations": {
         "terminal.background": "#1e1e2e",
         "terminal.foreground": "#c5c8c6",

@@ -1,0 +1,20 @@
+{
+  "name": "bookstoreproject",
+  "version": "1.0.0",
+  "description": "project with client and server interaction using REST API",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/udayhacks/bookStoreProject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/udayhacks/bookStoreProject/issues"
+  },
+  "homepage": "https://github.com/udayhacks/bookStoreProject#readme"
+}

@@ -7,7 +7,7 @@ from rest_framework.response import Response
 from .models import Book
 from .serializer import BookSerializer
 from rest_framework import status
-
+ 
 @api_view(['GET'])
 def get_books(request):
     books = Book.objects.all()
