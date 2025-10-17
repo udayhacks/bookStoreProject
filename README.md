@@ -1,5 +1,7 @@
-# bookStoreProject
-project with client and server interaction using REST API
+🚀 Featured Projects
+🛒 Book Store — Full‑Stack System Design (React + Django)
+
+Project with client and server interaction using REST API
 
               ┌───────────────┐
               │   GitHub Push │
@@ -31,20 +33,17 @@ project with client and server interaction using REST API
      ▼                       ▼
  Backend Deploy          Frontend Deploy
  (Render/Heroku)         (Vercel/Netlify)
- 
-A complete book store system built with a React frontend and Django backend (Django REST Framework). Implemented end-to-end features for browsing, searching, user authentication (JWT), cart & checkout flows, and an admin interface for managing inventory.
-Tools & Tech: React, Django, Django REST Framework, PostgreSQL, JWT, Axios, Docker (optional), GitHub.
+
+Overview:
+A complete book store system built with a React frontend and Django backend (Django REST Framework). Implements end-to-end features for browsing, searching, JWT authentication, cart, checkout, and an admin interface.
+
+Tools & Tech: React, Django, Django REST Framework, PostgreSQL, JWT, Axios, Docker, GitHub
 Highlights:
 
-Designed RESTful APIs and React components for product listing, filtering (by author, genre, price), and detailed book pages.
+Designed RESTful APIs and reusable React components for filtering, browsing, and detailed book views.
 
-Implemented secure authentication with JWT, role-based access for admin users, and protected routes on the frontend.
+Secure JWT authentication with role-based access and protected routes.
 
-Cart persistence, order creation, and basic checkout flow (mock payment integration).
+Persistent cart, order creation, and mock checkout system.
 
-Clear project structure, README with setup & run instructions, and environment configuration for local development.
-    Designed RESTful APIs and React components for product listing, filtering (by author, genre, price), and detailed book pages.
-    Implemented secure authentication with JWT, role-based access for admin users, and protected routes on the frontend.
-    Cart persistence, order creation, and basic checkout flow (mock payment integration).
-    Clear project structure, README with setup & run instructions, and environment configuration for local development.
-
+Includes setup guide, local environment configs, and CI/CD pipeline.
